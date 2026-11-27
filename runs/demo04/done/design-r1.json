@@ -1,0 +1,12 @@
+{
+  "role": "design",
+  "round": 1,
+  "status": "done",
+  "at": "2026-11-26T14:10:58+00:00",
+  "tool": "codex",
+  "task": "runs/demo04/tasks/design-r1.md",
+  "task_sha256": "4c3c686c486bb460ab8aa096da825b0d27dc4fa7de966f9ac6f167a0eb472189",
+  "outputs": {
+    "runs/demo04/output/design.md": "b4b135c2067079301f72de1f565fd9b58c8de60d1cf0575fc007fb1b3d9f4895"
+  }
+}

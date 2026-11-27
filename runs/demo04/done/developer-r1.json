@@ -1,0 +1,13 @@
+{
+  "role": "developer",
+  "round": 1,
+  "status": "done",
+  "at": "2026-11-26T14:13:26+00:00",
+  "tool": "codex",
+  "task": "runs/demo04/tasks/developer-r1.md",
+  "task_sha256": "7424b346b3b9e760224cf340cb36b15e174a11bb1fa33592a1a03523c364a501",
+  "outputs": {
+    "runs/demo04/evidence/draft-r1.html": "81e0ddf4f37e2de621d0b5985bd4f20e12270b5e31c8f9dc9e98e4bcc135fe42"
+  },
+  "website_sha256": "81e0ddf4f37e2de621d0b5985bd4f20e12270b5e31c8f9dc9e98e4bcc135fe42"
+}

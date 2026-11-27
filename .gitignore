@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+.claude/
+.codex/
+runs/*/layout.json
+
+/runs/demo01/
+/runs/demo02/
+/runs/demo03/

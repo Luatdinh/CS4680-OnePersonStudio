@@ -1,0 +1,17 @@
+{
+  "verdict": "revise",
+  "issues": [
+    {
+      "id": "Q1",
+      "severity": "minor",
+      "finding": "Email validation relies only on type=email typeMismatch (index.html L278-284), which accepts addresses without a dotted domain such as 'sam@gmail'; the form then shows the success confirmation for a likely typo.",
+      "fix": "In validate(), after the typeMismatch check, reject email values not matching /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/ (trimmed) and show the existing 'Please enter a valid email address, like you@example.com.' message."
+    },
+    {
+      "id": "Q2",
+      "severity": "minor",
+      "finding": "The '#plants { border-top }' rule (L50) applies to h2#plants rather than its section, so the divider is drawn flush on top of the heading text, only heading-wide, crowding it at all widths.",
+      "fix": "Apply the border to the plants section instead (e.g. class 'wrap plants' on the section at L128 and '.plants { border-top: 1px solid #d7ded1; }'), keeping id='plants' on the h2 so links still work; or add padding-top to the heading."
+    }
+  ]
+}

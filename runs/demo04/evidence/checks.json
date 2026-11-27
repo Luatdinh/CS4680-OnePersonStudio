@@ -1,0 +1,35 @@
+{
+  "team": {
+    "shop name": true,
+    "three products and exact prices": true,
+    "care light and watering terms": true,
+    "semantic landmarks and headings": true,
+    "valid internal section link": true,
+    "responsive viewport and styles": true,
+    "labeled required name and email": true,
+    "local-only form and inline script": true,
+    "no obvious remote dependencies": true
+  },
+  "baseline": {
+    "shop name": true,
+    "three products and exact prices": true,
+    "care light and watering terms": true,
+    "semantic landmarks and headings": true,
+    "valid internal section link": true,
+    "responsive viewport and styles": true,
+    "labeled required name and email": true,
+    "local-only form and inline script": true,
+    "no obvious remote dependencies": true
+  },
+  "first_draft": {
+    "shop name": true,
+    "three products and exact prices": true,
+    "care light and watering terms": true,
+    "semantic landmarks and headings": true,
+    "valid internal section link": true,
+    "responsive viewport and styles": true,
+    "labeled required name and email": true,
+    "local-only form and inline script": true,
+    "no obvious remote dependencies": true
+  }
+}

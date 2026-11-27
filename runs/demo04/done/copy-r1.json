@@ -1,0 +1,12 @@
+{
+  "role": "copy",
+  "round": 1,
+  "status": "done",
+  "at": "2026-11-26T14:10:50+00:00",
+  "tool": "claude",
+  "task": "runs/demo04/tasks/copy-r1.md",
+  "task_sha256": "5ba1ee5c54183cede8cf60c0da7b9a353188e01f502af3cd5f8d38b21d42a83d",
+  "outputs": {
+    "runs/demo04/output/copy.md": "7591e63095d4a336cbf0a6fad50bb3a67a173ebcb5af7afe09edc9a3084f8d86"
+  }
+}

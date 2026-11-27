@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-26T14:10:19+00:00",
+  "role": "design",
+  "round": 1,
+  "tool": "codex",
+  "task_sha256": "4c3c686c486bb460ab8aa096da825b0d27dc4fa7de966f9ac6f167a0eb472189",
+  "prompt": "Read roles/design.md, runs/demo04/request.txt, and runs/demo04/tasks/design-r1.md. Work only within runs/demo04 on your assigned outputs. Do not read baseline files. For website checks use python3 company.py --run runs/demo04 check team. When saved and verified, run python3 company.py --run runs/demo04 finish design 1. Do the work now, not just describe it."
+}

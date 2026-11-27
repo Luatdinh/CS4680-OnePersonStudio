@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-26T14:10:14+00:00",
+  "role": "copy",
+  "round": 1,
+  "tool": "claude",
+  "task_sha256": "5ba1ee5c54183cede8cf60c0da7b9a353188e01f502af3cd5f8d38b21d42a83d",
+  "prompt": "Read roles/copy.md, runs/demo04/request.txt, and runs/demo04/tasks/copy-r1.md. Work only within runs/demo04 on your assigned outputs. Do not read baseline files. For website checks use python3 company.py --run runs/demo04 check team. When saved and verified, run python3 company.py --run runs/demo04 finish copy 1. Do the work now, not just describe it."
+}

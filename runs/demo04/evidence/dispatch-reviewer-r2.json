@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-26T14:15:50+00:00",
+  "role": "reviewer",
+  "round": 2,
+  "tool": "claude",
+  "task_sha256": "59850d6ad4953798288bb1da20bd79c2b5fe6ae230bbc099be1e8805337b907b",
+  "prompt": "Read roles/reviewer.md, runs/demo04/request.txt, and runs/demo04/tasks/reviewer-r2.md. Work only within runs/demo04 on your assigned outputs. Do not read baseline files. For website checks use python3 company.py --run runs/demo04 check team. When saved and verified, run python3 company.py --run runs/demo04 finish reviewer 2. Do the work now, not just describe it."
+}

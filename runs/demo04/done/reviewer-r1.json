@@ -1,0 +1,15 @@
+{
+  "role": "reviewer",
+  "round": 1,
+  "status": "done",
+  "at": "2026-11-26T14:14:41+00:00",
+  "tool": "claude",
+  "task": "runs/demo04/tasks/reviewer-r1.md",
+  "task_sha256": "c3ea552e44e4281e094e19ebc585db263c9d7436cce2e9b212e930924fda0fc1",
+  "outputs": {
+    "runs/demo04/output/reviews/review-r1.md": "f3cf9ae0a1943563e1c50a77e30466d6b77d2a670a3b7a349c37dfebd86ce144",
+    "runs/demo04/output/reviews/review-r1.json": "f026f7722775da9c582e1b78886084eb78e31ed45b9a3f64c50bf6359173a569"
+  },
+  "verdict": "revise",
+  "website_sha256": "81e0ddf4f37e2de621d0b5985bd4f20e12270b5e31c8f9dc9e98e4bcc135fe42"
+}
